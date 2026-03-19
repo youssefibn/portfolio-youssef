@@ -1,0 +1,11 @@
+[
+{
+"name":"ANPR System",
+"description":"Automatic Number Plate Recognition using OpenCV and Tesseract OCR"
+},
+
+{
+"name":"Smart Student Assistant",
+"description":"AI mobile assistant built with Flutter and REST APIs"
+}
+]

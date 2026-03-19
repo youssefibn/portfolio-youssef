@@ -1,0 +1,40 @@
+.hero-buttons{
+
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:15px;
+
+}
+
+.btn-primary{
+
+border:1px solid #00ff41;
+padding:10px 20px;
+color:#00ff41;
+text-decoration:none;
+
+}
+
+.btn-primary:hover{
+
+background:#00ff41;
+color:black;
+
+}
+
+.btn-secondary{
+
+border:1px solid #00e5ff;
+padding:10px 20px;
+color:#00e5ff;
+text-decoration:none;
+
+}
+
+.btn-secondary:hover{
+
+background:#00e5ff;
+color:black;
+
+}
